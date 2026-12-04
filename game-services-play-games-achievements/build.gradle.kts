@@ -25,7 +25,7 @@ kotlin {
             implementation("com.google.android.gms:play-services-games-v2:22.0.0")
         }
         getByName("androidHostTest").dependencies {
-            implementation("org.mockito:mockito-core:5.20.0")
+            implementation("org.mockito:mockito-core:5.25.0")
         }
         commonTest.dependencies {
             implementation(kotlin("test"))
