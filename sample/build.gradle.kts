@@ -56,7 +56,7 @@ kotlin {
             implementation(baseLibs.jetbrains.compose.material3)
             implementation(baseLibs.jetbrains.compose.runtime)
             implementation(baseLibs.jetbrains.compose.ui)
-            implementation("io.coil-kt.coil3:coil-compose:3.6.0")
+            implementation("io.coil-kt.coil3:coil-compose:3.6.3")
             implementation(projects.gameServicesAchievements)
             implementation(projects.gameServicesLeaderboards)
             implementation(projects.gameServicesSavedGames)
