@@ -89,7 +89,7 @@ tasks.matching { it.name.startsWith("mergeNativeSdk") && it.name.endsWith("JniLi
 dependencies {
     implementation(projects.sample)
     implementation(baseLibs.jetbrains.compose.material3)
-    add("nativeSdkImplementation", "com.google.android.gms:play-services-games-v2-native-c:21.0.0-beta1")
+    add("nativeSdkImplementation", "com.google.android.gms:play-services-games-v2-native-c:22.2.0")
     implementation("androidx.activity:activity-compose:1.13.0")
     implementation(baseLibs.jetbrains.compose.ui.tooling)
     testImplementation(baseLibs.jetbrains.compose.foundation)

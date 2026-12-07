@@ -22,7 +22,7 @@ kotlin {
         }
         androidMain.dependencies {
             api("androidx.activity:activity:1.13.0")
-            implementation("com.google.android.gms:play-services-games-v2:22.0.0")
+            implementation("com.google.android.gms:play-services-games-v2:22.1.0")
         }
         getByName("androidHostTest").dependencies {
             implementation("org.mockito:mockito-core:5.25.0")

@@ -389,8 +389,8 @@ The native flavor calls `NativePlayGamesBackend` through JNI. Open the backend, 
 authentication, sign in, load achievements, report progress with a configured achievement ID,
 show the provider achievements screen, and request a Recall session. The screen confirms that
 Recall returned a session but does not display the token. Close the Activity and reopen it to
-check session cleanup. This exercises the C SDK against a real provider account. The C SDK beta
-does not expose leaderboards, saved games, social features, or player identity, so those actions
+check session cleanup. This exercises the C SDK against a real provider account. The native module
+does not bind leaderboards, saved games, social features, or player identity, so those actions
 remain in the Java flavor.
 
 Open `sample-host-ios/GameServicesSampleHost.xcodeproj` in Xcode, copy `Config.xcconfig` to the
