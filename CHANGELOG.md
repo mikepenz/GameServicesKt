@@ -4,6 +4,7 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
+- Update Google Play Games Services to `play-services-games-v2` 22.1.0 and the experimental native module / sample host to `play-services-games-v2-native-c` 22.2.0 (pinned archive checksum updated; the bound C headers are unchanged).
 - Add `GameServicesException.CloudUnavailable`, mapped from `GKErrorICloudUnavailable` and `GKErrorUbiquityContainerUnavailable`, so apps can tell users to sign in to iCloud / enable iCloud Drive.
 - Lower Android `minSdk` from 30 to 24 (matches the Play Games SDK requirement); native shim now targets API 24.
 - Fix standard Android achievement updates and overflow in step/percentage conversion.

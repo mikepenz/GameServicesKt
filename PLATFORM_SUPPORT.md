@@ -109,12 +109,13 @@ Opt into `ExperimentalGameServicesApi` and depend on `game-services-play-games-n
 `NativePlayGamesBackend(javaVm, activity)` takes the host's `JavaVM*` and a retained JNI global
 Activity reference. Create one on the Activity's UI thread and suspend `close()` before releasing
 that reference. The host APK must also include
-`com.google.android.gms:play-services-games-v2-native-c:21.0.0-beta1` and its Java dependencies;
+`com.google.android.gms:play-services-games-v2-native-c:22.2.0` and its Java dependencies;
 a Kotlin/Native library alone cannot package those Android classes or initialize an Activity.
 
-The pinned beta SDK provides boolean `signIn()` / `isAuthenticated()`, an `AchievementsClient`,
-and `RecallClient`. It has no player identity API, leaderboard API, save API, or social API in its
-shipped headers. It therefore does not implement the identity-bearing `GameServices` contract.
+The interop binds boolean `signIn()` / `isAuthenticated()`, an `AchievementsClient`, and
+`RecallClient`. SDK 22.2.0 also ships leaderboard, snapshot, game-stats, and players headers, but
+this module does not bind them yet, and the SDK still has no player identity API usable here. It
+therefore does not implement the identity-bearing `GameServices` contract.
 Use the existing unsupported feature clients for absent features. Do not mix the Android Java and
 C SDK session owners in one host. C SDK requests finish before cancellation/close releases handles.
 

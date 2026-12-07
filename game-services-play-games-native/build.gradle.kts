@@ -6,14 +6,14 @@ plugins {
     id("com.mikepenz.convention.publishing")
 }
 val sdk = configurations.create("sdk")
-dependencies { add(sdk.name, "com.google.android.gms:play-services-games-v2-native-c:21.0.0-beta1@aar") }
+dependencies { add(sdk.name, "com.google.android.gms:play-services-games-v2-native-c:22.2.0@aar") }
 val sdkDirectory = layout.buildDirectory.dir("pgs-sdk")
 val prepareSdk = tasks.register<Sync>("preparePlayGamesSdk") {
     from({ zipTree(sdk.singleFile) }) { include("prefab/modules/games_static/**") }
     into(sdkDirectory)
     doFirst {
         val digest = MessageDigest.getInstance("SHA-256").digest(sdk.singleFile.readBytes()).joinToString("") { "%02x".format(it) }
-        check(digest == "9c5fa026867bfbfe9773a82fdd308ed80eb9e067872b0adcc15543914f445c39") { "Unexpected PGS C SDK archive" }
+        check(digest == "da89553211222a88f9efa0749236046e09b4408eb4333a6b331d02bf082efd21") { "Unexpected PGS C SDK archive" }
     }
     doLast {
         // The exported ABI is C; only these two includes incorrectly require C++.
