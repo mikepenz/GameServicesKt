@@ -20,7 +20,7 @@ kotlin {
             api(project(":game-services-core"))
         }
         androidMain.dependencies {
-            api("androidx.activity:activity:1.13.0")
+            api("androidx.activity:activity:1.13.1")
             implementation("com.google.android.gms:play-services-games-v2:22.1.0")
         }
         getByName("androidHostTest").dependencies {
